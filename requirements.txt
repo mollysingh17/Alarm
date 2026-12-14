@@ -1,0 +1,9 @@
+# Agent + MCP (tested with pydantic-ai-slim 2.81, mcp 2.3)
+pydantic-ai-slim[anthropic,mcp]>=2.81
+mcp>=2.3
+pyyaml
+python-dotenv
+
+# Voice I/O (also needs: sudo apt install portaudio19-dev espeak-ng ffmpeg)
+RealtimeSTT[default]          # [default] adds the Whisper engine + voice detection
+RealtimeTTS[system]
