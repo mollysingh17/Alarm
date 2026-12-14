@@ -1,0 +1,42 @@
+CALENDAR — Jordan Rivera
+Timezone: America/Chicago
+Week of 2026-12-14
+==================================================
+
+Mon 2026-12-14
+  08:00-08:30  Gym (spin class) — Eastside Fitness
+  09:30-10:00  Team standup — Conf Room B
+  14:00-15:00  Q4 shipping review w/ Dana
+  19:00        Dinner at Mom's
+
+Tue 2026-12-15
+  07:30-08:15  Dentist — Dr. Okafor, 412 Elm St   [leave by 07:05]
+  10:00-11:00  Vendor call (Zoom)
+  16:00-16:30  1:1 with manager
+
+Wed 2026-12-16
+  09:30-10:00  Team standup
+  12:00-13:00  Lunch with Priya — Café Lumen
+  18:30-20:00  Pottery class
+
+Thu 2026-12-17
+  06:00        FLIGHT AA 1123 ORD -> DEN, departs 07:40   [alarm 04:45!]
+  All day      Denver site visit
+  21:10        Return flight lands ORD
+
+Fri 2026-12-18  (remote day)
+  10:00-10:30  Team standup (remote)
+  15:00        Office holiday party (optional)
+
+Sat 2026-12-19
+  09:00        Farmers market w/ Alex
+  14:00        Pick up dry cleaning — closes 15:00
+
+Sun 2026-12-20
+  (nothing scheduled — sleep in)
+
+RECURRING
+  Every Mon/Wed   Gym, 08:00
+  Every weekday   Standup, 09:30 (10:00 on Fri)
+  1st of month    Pay rent
+  Every Sunday    Call Grandma, 17:00

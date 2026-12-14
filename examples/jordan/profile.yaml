@@ -1,0 +1,52 @@
+# User profile — Jordan Rivera (fictional example)
+name: Jordan Rivera
+pronouns: they/them
+timezone: America/Chicago
+locale: en-US
+
+sleep:
+  target_hours: 7.5
+  usual_bedtime: "23:00"
+  chronotype: night_owl        # early_bird | neutral | night_owl
+  snooze_tendency: high        # low | medium | high
+  max_snoozes: 2
+
+wake:
+  weekday_default: "06:45"
+  weekend_default: "08:30"
+  earliest_allowed: "05:00"
+  buffer_before_first_event_min: 75   # time needed to get ready + commute
+
+commute:
+  mode: transit                # car | transit | bike | walk | remote
+  typical_minutes: 35
+  bad_weather_extra_minutes: 15
+  remote_days: [Fri]
+
+alarm_preferences:
+  sound: soft_chimes
+  volume_ramp_seconds: 60
+  vibrate: true
+  smart_wake_window_min: 20    # may ring up to 20 min early during light sleep
+  quiet_hours:
+    start: "23:30"
+    end: "06:00"
+
+work:
+  employer: Northwind Logistics
+  role: Operations Analyst
+  hours: "09:00-17:30"
+  days: [Mon, Tue, Wed, Thu, Fri]
+
+health:
+  medications:
+    - name: Vitamin D
+      time: "07:15"
+    - name: Allergy tablet
+      time: "21:30"
+
+contacts:
+  emergency:
+    name: Sam Rivera
+    relation: sibling
+    phone: "+1-555-0142"

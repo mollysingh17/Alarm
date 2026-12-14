@@ -1,0 +1,54 @@
+# User profile — Priya Nair (fictional example)
+name: Priya Nair
+pronouns: she/her
+timezone: Europe/London
+locale: en-GB
+
+sleep:
+  target_hours: 8
+  usual_bedtime: "21:45"
+  chronotype: early_bird
+  snooze_tendency: low
+  max_snoozes: 0
+
+wake:
+  weekday_default: "05:30"
+  weekend_default: "06:30"
+  earliest_allowed: "04:30"
+  buffer_before_first_event_min: 45
+
+commute:
+  mode: bike
+  typical_minutes: 20
+  bad_weather_extra_minutes: 10
+  bad_weather_fallback: bus
+  remote_days: []
+
+alarm_preferences:
+  sound: birdsong
+  volume_ramp_seconds: 30
+  vibrate: false
+  smart_wake_window_min: 10
+  quiet_hours:
+    start: "22:00"
+    end: "05:00"
+
+work:
+  employer: St. Brigid's Hospital
+  role: Staff Nurse
+  shift_pattern: rotating      # varies week to week, see calendar
+  shifts:
+    early: "07:00-15:00"
+    late: "14:00-22:00"
+    night: "21:30-07:30"
+
+family:
+  children:
+    - name: Arjun
+      age: 7
+      school_start: "08:45"
+  school_run: alternate_days   # shares with partner
+
+health:
+  medications: []
+  hydration_reminder: true
