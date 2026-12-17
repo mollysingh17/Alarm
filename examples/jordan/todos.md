@@ -1,0 +1,6 @@
+- [ ] Bring the carrier delay numbers to the Q4 review (due 2026-12-14)
+- [ ] Pack for Denver: laptop charger, badge, site visit checklist (due 2026-12-16)
+- [ ] Return library books (due 2026-12-19)
+- [ ] Renew driver's license (due 2027-01-09)
+- [ ] Text Sam about holiday travel plans
+- [x] Move Q4 review prep to the morning
