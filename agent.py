@@ -1,7 +1,8 @@
 import asyncio
+import sys
 from datetime import date
 from dotenv import load_dotenv
-from fastmcp.client.transports import PythonStdioTransport
+from fastmcp.client.transports import StdioTransport
 from pydantic_ai import Agent
 from pydantic_ai.mcp import MCPToolset
 
@@ -36,7 +37,7 @@ At the start of each chat:
 
 
 def make_agent(today: date, data_dir: str = "data") -> Agent:
-    notes = MCPToolset(PythonStdioTransport("notes_server.py", args=[data_dir]))
+    notes = MCPToolset(StdioTransport(sys.executable, ["-m", "notes_mcp.server", data_dir]))
     return Agent(MODEL, toolsets=[notes], instructions=INSTRUCTIONS.format(today=today))
 
 

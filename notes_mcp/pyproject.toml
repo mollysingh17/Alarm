@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "notes-mcp"
+version = "0.1.0"
+description = "MCP server for the alarm app's notes and routines"
+requires-python = ">=3.12"
+dependencies = ["mcp>=2.3"]
+
+[project.scripts]
+notes-mcp = "notes_mcp.server:main"
